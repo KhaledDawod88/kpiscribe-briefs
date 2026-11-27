@@ -1,4 +1,4 @@
-# kpi-brief-writer
+# kpiscribe-briefs
 
 Paste your KPI numbers into a CSV. Get a short written brief in English and Arabic, ready to edit and send.
 
