@@ -1,0 +1,6 @@
+kpi,current,previous,target,higher_is_better
+Tickets resolved within SLA (%),91.5,93.2,95,yes
+Average resolution time (hours),6.8,7.9,8,no
+Test pass rate (%),97.4,96.1,98,yes
+Open critical defects,4,9,5,no
+Customer satisfaction (score),4.4,4.4,4.5,yes
